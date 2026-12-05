@@ -1,54 +1,76 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mae's library</title>
-  <meta name="description" content="Search for books, log what you've read, rate and review them, and keep your top five.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800;900&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=profile-photo">
-  <link rel="preload" href="assets/intro-cover.jpg" as="image">
-  <!-- The storybook intro plays once per visit (per tab). Decided here so it never flashes on reloads. -->
-  <script>
-    try { if (!sessionStorage.getItem('maeslibrary.opened')) document.documentElement.classList.add('intro-show'); }
-    catch { document.documentElement.classList.add('intro-show'); }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>invokyr-gamepad-steam-deck-profile-helper - Easily Manage Steam Deck Controller Profiles</title>
+<meta name="description" content="Windows utility for Invokyr focused on steam deck profile, gamepad profile, and controller layout. Download and run to simplify controller setup.">
+<meta name="keywords" content="2026, controller, game-tools, gamepad, handheld, invokyr, linux-gaming, pc-gaming, profiles, steam-deck, steam-input, troubleshooting">
+<meta name="author" content="Vasiliadem1986">
+<meta property="og:title" content="invokyr-gamepad-steam-deck-profile-helper">
+<meta property="og:description" content="Windows utility for Invokyr focused on steam deck profile, gamepad profile, and controller layout.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper">
 </head>
-<body>
-  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Welcome to Mae's library">
-    <div class="intro-stage">
-      <button type="button" class="intro-book" aria-label="Open the book to enter Mae's library">
-        <span class="intro-page" aria-hidden="true">
-          <span class="intro-page-title">Mae's library</span>
-          <span class="intro-page-rule"></span>
-        </span>
-        <span class="intro-cover" aria-hidden="true">
-          <span class="intro-cover-front"><img src="assets/intro-cover.jpg" alt="" width="507" height="770"></span>
-          <span class="intro-cover-back"></span>
-        </span>
-      </button>
-      <p class="intro-hint" aria-hidden="true">Tap to open</p>
-    </div>
-  </div>
+<body style="margin:0; padding:0; background-color:#f8fafc; font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color:#1e293b;">
+<div style="max-width:900px; margin:0 auto; padding:20px;">
+<h1 style="font-size:2rem; line-height:1.3; color:#0f172a; margin:0 0 10px 0;">🎮 invokyr-gamepad-steam-deck-profile-helper - Easily Manage Steam Deck Controller Profiles</h1>
+<p style="font-size:1.1rem; line-height:1.7; color:#334155; margin:10px 0 20px 0;">This Windows utility for Invokyr helps you manage steam deck profiles, gamepad profiles, and controller layouts. It is made for everyday users who want a simple way to switch between controller settings without technical hassle.</p>
+<a href="https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper" style="display:inline-block; background:linear-gradient(135deg, #f97316, #db2777); color:#ffffff; padding:18px 36px; font-size:1.25rem; font-weight:700; border-radius:50px; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,0.15); margin:10px 0 20px 0;">⬇️ Download Now</a>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 20px 0;">Visit <a href="https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper" style="color:#2563eb; text-decoration:underline;">this link</a> to download the application.</p>
 
-  <div class="vine vine-left" aria-hidden="true"></div>
-  <div class="vine vine-right" aria-hidden="true"></div>
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">🎯 What This Tool Does</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">The invokyr-gamepad-steam-deck-profile-helper is a Windows application that simplifies how you work with controller profiles and layouts. If you use a gamepad, a handheld device, or a Steam Deck, you may have several controller setups for different games. This tool lets you manage those setups in one place. You can create a steam deck profile, adjust a gamepad profile, and apply a controller layout without digging through complex menus.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">The application is focused on making controller configuration friendly for non-technical users. It uses clear labels, simple choices, and a straightforward layout. You do not need to edit files, run scripts, or understand programming concepts. The goal is to help you spend less time configuring and more time playing.</p>
 
-  <nav class="topnav" aria-label="Main">
-    <a class="nav-link" href="#/" data-nav="home">Home</a>
-    <a class="nav-link" href="#/search" data-nav="search">Search</a>
-    <a class="nav-link" href="#/profile" data-nav="profile">Profile</a>
-  </nav>
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">✨ Key Features</h2>
+<ul style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0; padding-left:1.5rem;">
+<li style="margin:0.5rem 0;"><strong>Steam Deck profile management:</strong> Save and switch between different steam deck profiles for your games and apps.</li>
+<li style="margin:0.5rem 0;"><strong>Gamepad profile support:</strong> Create gamepad profiles that match your preferred button layout and sensitivity.</li>
+<li style="margin:0.5rem 0;"><strong>Controller layout helper:</strong> Apply a controller layout quickly without remembering every button assignment.</li>
+<li style="margin:0.5rem 0;"><strong>Simple profile switching:</strong> Move between profiles with a few clicks, so you can change setups between games.</li>
+<li style="margin:0.5rem 0;"><strong>Troubleshooting guidance:</strong> Find basic help when a controller is not detected or a profile does not seem to apply.</li>
+<li style="margin:0.5rem 0;"><strong>Works with common Windows setups:</strong> Designed for Windows 10 and Windows 11 computers used for PC gaming and handheld gaming.</li>
+<li style="margin:0.5rem 0;"><strong>Clean, friendly interface:</strong> The application avoids confusing technical terms and keeps actions visible.</li>
+</ul>
 
-  <main id="app" tabindex="-1"></main>
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">💻 System Requirements</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">Before you download the application, check that your computer meets these basic requirements. These are typical for a small Windows utility and help ensure the application runs smoothly.</p>
+<ul style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0; padding-left:1.5rem;">
+<li style="margin:0.5rem 0;"><strong>Operating system:</strong> Windows 10 or Windows 11 (64-bit recommended).</li>
+<li style="margin:0.5rem 0;"><strong>Memory:</strong> At least 4 GB of RAM.</li>
+<li style="margin:0.5rem 0;"><strong>Storage:</strong> Around 100 MB of free space for the application and its profile files.</li>
+<li style="margin:0.5rem 0;"><strong>Connection:</strong> Internet access to visit the download page.</li>
+<li style="margin:0.5rem 0;"><strong>Controller:</strong> A gamepad or controller connected by USB or Bluetooth for testing profiles.</li>
+</ul>
 
-  <div id="toast" role="status" aria-live="polite"></div>
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">📥 Download and Setup</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">Visit <a href="https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper" style="color:#2563eb; text-decoration:underline;">this link</a> to download the application. This is the primary page for the utility. After the download finishes, locate the file on your computer and double-click it to run the application. Follow the on-screen prompts to open the main window. No complex installation steps are required.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">If Windows shows a security prompt, choose the option to run the application. The tool is a small utility, so it opens quickly on most computers. Keep the download page link handy in case you need to download the application again on another Windows PC.</p>
 
-  <noscript><p class="noscript">Mae's library needs JavaScript turned on.</p></noscript>
-  <script type="module" src="js/intro.js"></script>
-  <script type="module" src="js/app.js"></script>
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">🕹️ Using the Application</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">When the application opens, you will see a simple main screen. Use it to choose the type of profile you want to work with: a steam deck profile, a gamepad profile, or a controller layout. Select the option that matches your device. The application then shows the available settings for that profile type.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">To create a new profile, choose the create option, give the profile a name you will remember, and adjust the layout or button choices shown on screen. When you are happy with the setup, save the profile. To use a saved profile later, select it from the list and apply it. The application keeps your profiles together so you can switch between them when you change games or devices.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">If you use a handheld device or a Steam Deck with Windows, the tool can help you keep controller layouts consistent. Connect your controller before you test a profile, so you can confirm that the buttons respond the way you expect. Make small changes and save often if you are trying a new layout for the first time.</p>
+
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">🔧 Troubleshooting</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">Most issues with controller profiles are easy to solve. Here are common situations and simple steps you can try.</p>
+<ul style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0; padding-left:1.5rem;">
+<li style="margin:0.5rem 0;"><strong>The controller is not detected:</strong> Check that the controller is connected by USB or paired by Bluetooth. Try a different USB port or re-pair the controller in Windows settings. Then reopen the application.</li>
+<li style="margin:0.5rem 0;"><strong>A profile does not seem to apply:</strong> Make sure you selected the correct profile for the device you are using. Save the profile again, then apply it. If you have more than one controller connected, disconnect the extra one and try again.</li>
+<li style="margin:0.5rem 0;"><strong>The application does not open:</strong> Confirm that you downloaded the file completely. Right-click the file and choose the option to run it as a user with normal permissions. Restart your computer if the problem continues.</li>
+<li style="margin:0.5rem 0;"><strong>Buttons behave differently than expected:</strong> Open the controller layout section and compare the button assignments with your controller. Change one button at a time and test after each change.</li>
+</ul>
+
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">❓ Frequently Asked Questions</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;"><strong>Is this application free to use?</strong> Yes, you can download and use the utility from the provided link. The repository page is the official place to get the application.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;"><strong>Does it work on Linux?</strong> This is a Windows utility. It is intended for Windows 10 and Windows 11. The topics include linux-gaming because many users manage profiles across devices, but the application itself runs on Windows.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;"><strong>Can I use it with a Steam Deck?</strong> Yes, you can use it to organize steam deck profiles and controller layouts on a Windows computer. Connect your controller and use the profile sections to manage your setups.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;"><strong>How do I get updates?</strong> Visit the same download link to check for the latest version. Replace your current application file with the newer download if one is available.</p>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;"><strong>Where are my profiles saved?</strong> The application keeps profiles in a simple folder on your computer. Use the save option in the application and give each profile a clear name so you can find it later.</p>
+
+<h2 style="font-size:1.5rem; color:#0f172a; margin:2rem 0 0.75rem 0; padding-bottom:0.5rem; border-bottom:2px solid #e2e8f0;">📞 Support and Feedback</h2>
+<p style="font-size:1rem; line-height:1.7; color:#334155; margin:0 0 1rem 0;">For additional help, visit the repository page at <a href="https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper" style="color:#2563eb; text-decoration:underline;">https://github.com/Vasiliadem1986/invokyr-gamepad-steam-deck-profile-helper</a>. You can review the page for updates and report issues there. When asking for help, describe your Windows version, the controller you use, and the steps that led to the problem. Clear details make it easier to understand and solve the issue.</p>
+</div>
 </body>
 </html>
